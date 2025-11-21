@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="l.png" type="image/x-icon" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+
+    <title>LumoraSolution</title>
+
+    <!-- font awesome cdn link  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/swiper@7/swiper-bundle.min.css"
+    />
+
+    <!-- custom css file link  -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- header section starts  -->
+
+    <header class="header">
+      <a href="#" class="logo" style=""><img src="l.png" style="width:50px;position:relative; top:0px;"><span style="position:relative; top:-15px;">LumoraSolution</span></a>
+
+      <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#services">services</a>
+        <a href="#projects">projects</a>
+      </nav>
+
+      <div class="icons">
+        <div id="menu-btn" class="fas fa-bars"></div>
+        <div id="info-btn" class="fas fa-info-circle"></div>
+        <div id="search-btn" class="fas fa-search" style="display:none;"></div>
+        <div id="login-btn" class="fas fa-user" style="display:none;"></div>
+      </div>
+
+      <form action="" class="search-form">
+        <input
+          type="search"
+          name=""
+          placeholder="search here..."
+          id="search-box"
+        />
+        <label for="search-box" class="fas fa-search"></label>
+      </form>
+
+      <form action="" class="login-form">
+        <h3>login form</h3>
+        <input type="email" placeholder="enter your email" class="box" />
+        <input type="password" placeholder="enter your password" class="box" />
+        <div class="flex">
+          <input type="checkbox" name="" id="remember-me" />
+          <label for="remember-me">remember me</label>
+          <a href="#">forgot password?</a>
+        </div>
+        <input type="submit" value="login now" class="btn" />
+        <p>don't have an account <a href="#">create one!</a></p>
+      </form>
+    </header>
+
+    <div class="contact-info">
+      <div id="close-contact-info" class="fas fa-times"></div>
+
+     <a href="https://wa.me/message/CDPRE5P2JZFCG1"><div class="info">
+        <i class="fas fa-phone"></i>
+        <h3>phone number</h3>
+        <p>+7280118920</p>
+      </div></a>
+
+      <a href="mailto:kenedyteuma@gmail.com"><div class="info">
+        <i class="fas fa-envelope"></i>
+        <h3>email address</h3>
+        <p>kenedyteuma@gmail.com</p>
+      </div></a>
+
+      <a href="https://www.facebook.com/share/1Fobxhgrw6/?mibextid=wwXIfr"><div class="info">
+        <i class="fab fa-facebook"></i>
+        <h3>facebook</h3>
+        <p>LumoraSolution</p>
+      </div></a>
+    </div>
+
+    <!-- header section ends -->
+
+    <!-- home section starts  -->
+
+    <section class="home" id="home">
+      <div class="swiper home-slider">
+        <div class="swiper-wrapper">
+          <section
+            class="swiper-slide slide"
+            style="background: url(bg1.avif) no-repeat"
+          >
+            <div class="content">
+              <h3>Innovating Your Digital Future</h3>
+              <p>
+                Elevate your business with cutting-edge web development, mobile applications, and AI solutions.
+              </p>
+              <a href="#about" class="btn">get started</a>
+            </div>
+          </section>
+
+          <section
+            class="swiper-slide slide"
+            style="background: url(bg2.avif) no-repeat"
+          >
+            <div class="content">
+              <h3>Where Technology Meets Vision</h3>
+              <p>
+                Tailored IT solutions that fit your unique business needs. Let's build something amazing together.
+              </p>
+              <a href="#about" class="btn">get started</a>
+            </div>
+          </section>
+        </div>
+
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <!-- home section ends -->
+
+    <!-- about section starts  -->
+
+    <section class="about" id="about">
+      <h1 class="heading">about us</h1>
+
+      <div class="row">
+
+        <div class="content">
+          <h3>We will provide you the best work which you dreamt for!</h3>
+          <p>
+            At Software Company, we harness the power of technology to create innovative solutions that drive business success. From dynamic websites to transformative mobile apps and cutting-edge AI, we're your partners in navigating the digital landscape
+          </p>
+          <a href="#services" class="btn">read more</a>
+        </div>
+      </div>
+
+      <div class="box-container">
+        <div class="box">
+          <h3>4+</h3>
+          <p>years of experience</p>
+        </div>
+
+        <div class="box">
+          <h3>50+</h3>
+          <p>project completed</p>
+        </div>
+
+        <div class="box">
+          <h3>50+</h3>
+          <p>satiesfied clients</p>
+        </div>
+
+        <div class="box">
+          <h3>7+</h3>
+          <p>active developers</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- about section ends -->
+
+    <!-- services section starts  -->
+
+    <section class="services" id="services">
+      <h1 class="heading">our services</h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="FACode.png" alt="" />
+          <h3>Custom Web Development</h3>
+          <p>
+            Transformative web designs that elevate your digital presence, ensuring user-friendly experiences across all devices.
+          </p>
+        </div>
+
+        <div class="box">
+          <img src="Phone.png" alt="" />
+          <h3>Mobile App Development</h3>
+          <p>
+            Innovative mobile apps for iOS and Android, tailored to enhance engagement and streamline your business operations.
+          </p>
+        </div>
+
+        <div class="box">
+          <img src="AIndML.png" alt="" />
+          <h3>AI & Machine Learning Solutions
+          </h3>
+          <p>
+            Leverage AI and machine learning to unlock data insights, automate processes, and revolutionize your business strategy.
+          </p>
+        </div>
+
+        <div class="box">
+          <img src="Lock.png" alt="" />
+          <h3>Cybersecurity Services</h3>
+          <p>
+            Comprehensive cybersecurity solutions to protect your digital assets and ensure business continuity against evolving threats.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- services section ends -->
+
+    <!-- projects section starts  -->
+
+    <section class="projects" id="projects">
+      <h1 class="heading">our projects</h1>
+
+      <div class="box-container">
+        <a href="em.jpg" class="box">
+
+          <div class="content">
+            <div class="info">
+              <h3>E-commerce</h3>
+              <p>shop online</p>
+            </div>
+            <i class="fas fa-plus"></i>
+          </div>
+        </a> 
+
+        <a href="ChatbotE.png" class="box">
+
+          <div class="content">
+            <div class="info">
+              <h3>Educator</h3>
+              <p>Chatbot for education</p>
+            </div>
+            <i class="fas fa-plus"></i>
+          </div>
+        </a> 
+
+        <a href="st.jpg" class="box">
+
+          <div class="content">
+            <div class="info">
+              <h3>Stock manager</h3>
+              <p>stock management system</p>
+            </div>
+            <i class="fas fa-plus"></i>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- projects section ends -->
+
+    <!-- reviews section starts  -->
+
+    <!-- reviews section ends -->
+
+
+    <!-- contact section starts  -->
+
+    <!-- contact section ends -->
+
+    
+
+    <!-- footer section starts  -->
+
+    <section class="footer">
+      <div class="links">
+        <a class="btn" href="#home">home</a>
+        <a class="btn" href="#about">about</a>
+        <a class="btn" href="#services">services</a>
+        <a class="btn" href="#projects">projects</a>
+      </div>
+
+      <div class="credit">
+        created by
+        
+          <span>LumoraSolution</span>
+        
+        | all rights reserved!
+      </div>
+    </section>
+
+    <!-- footer section ends -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/js/lightgallery.min.js"></script>
+
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+
+    <!-- custom js file link  -->
+    <script src="script.js"></script>
+
+    <script>
+      lightGallery(document.querySelector(".projects .box-container"));
+    </script>
+  </body>
+</html>
